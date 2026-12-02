@@ -10,7 +10,7 @@ st.set_page_config(page_title="Personality type predictor")
 
 tracking_db = Path(__file__).resolve().with_name("mlflow.db")
 mlflow.set_tracking_uri(f"sqlite:///{tracking_db.as_posix()}")
-RUN_ID = "49d57266f7c74e95817d2f517af746b6"
+RUN_ID = "5a3c3cecba164c1aa280610e0b89072a"
 
 
 @st.cache_resource
